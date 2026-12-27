@@ -64,20 +64,20 @@ L'objectif est de simplifier la communication, d'améliorer l'organisation et de
 | CSS3 | Mise en forme |
 | JavaScript | Interactivité |
 | Blade | Moteur de templates |
-| Git & GitLab | Gestion du code source |
+| Git & GitHub | Gestion du code source |
 
 ## Installation du projet
 
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://gitlab.com/ayajokh076/gestion-rendezvous.git
+git clone https://github.com/ayajokh076/rdv-ecole.git
 ```
 
 ### 2. Accéder au dossier
 
 ```bash
-cd gestion-rendezvous
+cd rdv-ecole
 ```
 
 ### 3. Installer les dépendances PHP
@@ -92,7 +92,7 @@ composer install
 cp .env.example .env
 ```
 
-Sous Windows PowerShell, tu peux également utiliser :
+Sous Windows PowerShell :
 
 ```powershell
 Copy-Item .env.example .env
@@ -125,7 +125,7 @@ Adapter les informations selon la configuration locale.
 php artisan migrate
 ```
 
-Si les Seeders du projet sont configurés, les données initiales peuvent être ajoutées avec :
+Si les Seeders du projet sont configurés :
 
 ```bash
 php artisan db:seed
@@ -135,11 +135,6 @@ php artisan db:seed
 
 ```bash
 npm install
-```
-
-Puis compiler les ressources :
-
-```bash
 npm run build
 ```
 
@@ -149,7 +144,7 @@ npm run build
 php artisan serve
 ```
 
-Accéder à l'application depuis :
+Accéder à l'application :
 
 ```text
 http://127.0.0.1:8000
@@ -176,11 +171,11 @@ Il permet de mettre en pratique les compétences en développement web, notammen
 - Création d'interfaces avec Blade, HTML et CSS.
 - Organisation du code selon l'architecture MVC.
 - Gestion des opérations CRUD.
-- Utilisation de Git pour le suivi du projet.
+- Utilisation de Git et GitHub pour le suivi du projet.
 
 ## Auteur
 
-**Aya Jokh**
+**Aya ELJokh**
 
 Projet de fin d'études – Développement Digital, option Web Full Stack.
 
